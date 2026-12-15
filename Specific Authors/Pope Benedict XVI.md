@@ -50,3 +50,13 @@ help avoid conflicts, and he names the Middle East as a deep concern. He
 says the Church must witness through united communities marked by
 forgiveness, service, truth, and justice. His final word is "Do not be
 afraid": open your hearts to Christ.
+
+## Sources
+
+Full texts are published by the Vatican.
+
+- [Christmas Eve homily, 2005](https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html)
+- [Christmas Eve homily, 2006](https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20061224_christmas.html)
+- [Christmas Eve homily, 2007](https://www.vatican.va/content/benedict-xvi/en/homilies/2007/documents/hf_ben-xvi_hom_20071224_christmas.html)
+- [Urbi et Orbi, Christmas 2005](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20051225_urbi.html)
+- [Urbi et Orbi, Christmas 2006](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20061225_urbi.html)
