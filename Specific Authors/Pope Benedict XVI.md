@@ -219,3 +219,12 @@ Full texts are published by the Vatican.
 - [Christmas Eve homily, 2007](https://www.vatican.va/content/benedict-xvi/en/homilies/2007/documents/hf_ben-xvi_hom_20071224_christmas.html)
 - [Urbi et Orbi, Christmas 2005](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20051225_urbi.html)
 - [Urbi et Orbi, Christmas 2006](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20061225_urbi.html)
+
+## To Find
+
+
+
+
+
+
+<!-- Placeholder: add items here. -->
