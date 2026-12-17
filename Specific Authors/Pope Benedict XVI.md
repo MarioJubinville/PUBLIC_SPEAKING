@@ -217,12 +217,10 @@ Full texts are published by the Vatican.
 - [Christmas Eve homily, 2005](https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html)
 - [Christmas Eve homily, 2006](https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20061224_christmas.html)
 - [Christmas Eve homily, 2007](https://www.vatican.va/content/benedict-xvi/en/homilies/2007/documents/hf_ben-xvi_hom_20071224_christmas.html)
-- [Urbi et Orbi, Christmas 2005](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20051225_urbi.html)
-- [Urbi et Orbi, Christmas 2006](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20061225_urbi.html)
+- [Urbi et Orbi, Christmas 2005](https://www.vatican.va/content/benedict-xvi/en/messages/nativity/documents/hf_ben-xvi_msg_20051225.html)
+- [Urbi et Orbi, Christmas 2006](https://www.vatican.va/content/benedict-xvi/en/messages/nativity/documents/hf_ben-xvi_msg_20061224.html)
 
 ## To Find
-
-
 
 
 
@@ -259,3 +257,4 @@ The word "peace" brings us to a third key to the liturgy of this holy Night. The
 Among Christians, the word "peace" has taken on a very particular meaning: it has become a word to designate communion in the Eucharist. There Christ's peace is present. In all the places where the Eucharist is celebrated, a great network of peace spreads through the world. The communities gathered around the Eucharist make up a kingdom of peace as wide as the world itself. When we celebrate the Eucharist we find ourselves in Bethlehem, in the "house of bread". Christ gives himself to us and, in doing so, gives us his peace. He gives it to us so that we can carry the light of peace within and give it to others. He gives it to us so that we can become peacemakers and builders of peace in the world. And so we pray: Lord, fulfil your promise! Where there is conflict, give birth to peace! Where there is hatred, make love spring up! Where darkness prevails, let light shine! Make us heralds of your peace! Amen.
 
 (Source: [vatican.va](https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html), Libreria Editrice Vaticana)
+END
