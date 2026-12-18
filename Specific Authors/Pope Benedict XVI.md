@@ -217,8 +217,8 @@ Full texts are published by the Vatican.
 - [Christmas Eve homily, 2005](https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html)
 - [Christmas Eve homily, 2006](https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20061224_christmas.html)
 - [Christmas Eve homily, 2007](https://www.vatican.va/content/benedict-xvi/en/homilies/2007/documents/hf_ben-xvi_hom_20071224_christmas.html)
-- [Urbi et Orbi, Christmas 2005](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20051225_urbi.html)
-- [Urbi et Orbi, Christmas 2006](https://www.vatican.va/content/benedict-xvi/en/messages/urbi/documents/hf_ben-xvi_mes_20061225_urbi.html)
+- [Urbi et Orbi, Christmas 2005](https://www.vatican.va/content/benedict-xvi/en/messages/nativity/documents/hf_ben-xvi_msg_20051225.html)
+- [Urbi et Orbi, Christmas 2006](https://www.vatican.va/content/benedict-xvi/en/messages/nativity/documents/hf_ben-xvi_msg_20061224.html)
 
 ## To Find
 
@@ -232,18 +232,18 @@ Full texts, quoted verbatim.
 
 MIDNIGHT MASS
 
-**SOLEMNITY OF THE NATIVITY OF THE LORD**
+SOLEMNITY OF THE NATIVITY OF THE LORD
 
-**_HOMILY OF HIS HOLINESS BENEDICT XVI_**
+***HOMILY OF HIS HOLINESS BENEDICT XVI***
 
-_Vatican Basilica_
-_Saturday, 24 December 2005_
+*Vatican Basilica*
+*Saturday, 24 December 2005*
 
 "The Lord said to me: You are my son; this day I have begotten you". With these words of the second Psalm, the Church begins the Vigil Mass of Christmas, at which we celebrate the Birth of Jesus Christ our Redeemer in a stable in Bethlehem. This Psalm was once a part of the coronation rite of the kings of Judah. The People of Israel, in virtue of its election, considered itself in a special way a son of God, adopted by God. Just as the king was the personification of the people, his enthronement was experienced as a solemn act of adoption by God, whereby the King was in some way taken up into the very mystery of God. At Bethlehem night, these words, which were really more an expression of hope than a present reality, took on new and unexpected meaning. The Child lying in the manger is truly God's Son. God is not eternal solitude but rather a circle of love and mutual self-giving. He is Father, Son and Holy Spirit.
 
 But there is more: in Jesus Christ, the Son of God, God himself, God from God, became man. To him the Father says: "You are my son". God's everlasting "today" has come down into the fleeting today of the world and lifted our momentary today into God's eternal today. God is so great that he can become small. God is so powerful that he can make himself vulnerable and come to us as a defenceless child, so that we can love him. God is so good that he can give up his divine splendour and come down to a stable, so that we might find him, so that his goodness might touch us, give itself to us and continue to work through us. This is Christmas: "You are my son, this day I have begotten you". God has become one of us, so that we can be with him and become like him. As a sign, he chose the Child lying in the manger: this is how God is. This is how we come to know him. And on every child shines something of the splendour of that "today", of that closeness of God which we ought to love and to which we must yield - it shines on every child, even on those still unborn.
 
-Let us listen to a second phrase from the liturgy of this holy Night, one taken from the Book of the Prophet Isaiah: "Upon the people who walked in darkness a great light has shone" (_Is_ 9:1). The word "light" pervades the entire liturgy of tonight's Mass. It is found again in the passage drawn from Saint Paul's letter to Titus: "The grace of God has appeared" (2:11). The expression "has appeared", in the original Greek says the same thing that was expressed in Hebrew by the words "a light has shone": this "apparition" - this "epiphany" - is the breaking of God's light upon a world full of darkness and unsolved problems. The Gospel then relates that the glory of the Lord appeared to the shepherds and "shone around them" (_Lk_ 2:9). Wherever God's glory appears, light spreads throughout the world. Saint John tells us that "God is light and in him is no darkness" (_1 Jn_ 1:5). The light is a source of life.
+Let us listen to a second phrase from the liturgy of this holy Night, one taken from the Book of the Prophet Isaiah: "Upon the people who walked in darkness a great light has shone" (*Is* 9:1). The word "light" pervades the entire liturgy of tonight's Mass. It is found again in the passage drawn from Saint Paul's letter to Titus: "The grace of God has appeared" (2:11). The expression "has appeared", in the original Greek says the same thing that was expressed in Hebrew by the words "a light has shone": this "apparition" - this "epiphany" - is the breaking of God's light upon a world full of darkness and unsolved problems. The Gospel then relates that the glory of the Lord appeared to the shepherds and "shone around them" (*Lk* 2:9). Wherever God's glory appears, light spreads throughout the world. Saint John tells us that "God is light and in him is no darkness" (*1 Jn* 1:5). The light is a source of life.
 
 But first, light means knowledge; it means truth, as contrasted with the darkness of falsehood and ignorance. Light gives us life, it shows us the way. But light, as a source of heat, also means love. Where there is love, light shines forth in the world; where there is hatred, the world remains in darkness. In the stable of Bethlehem there appeared the great light which the world awaits. In that Child lying in the stable, God has shown his glory - the glory of love, which gives itself away, stripping itself of all grandeur in order to guide us along the way of love. The light of Bethlehem has never been extinguished. In every age it has touched men and women, "it has shone around them". Wherever people put their faith in that Child, charity also sprang up - charity towards others, loving concern for the weak and the suffering, the grace of forgiveness. From Bethlehem a stream of light, love and truth spreads through the centuries. If we look to the Saints - from Paul and Augustine to Francis and Dominic, from Francis Xavier and Teresa of Avila to Mother Teresa of Calcutta - we see this flood of goodness, this path of light kindled ever anew by the mystery of Bethlehem, by that God who became a Child. In that Child, God countered the violence of this world with his own goodness. He calls us to follow that Child.
 
@@ -254,3 +254,39 @@ The word "peace" brings us to a third key to the liturgy of this holy Night. The
 Among Christians, the word "peace" has taken on a very particular meaning: it has become a word to designate communion in the Eucharist. There Christ's peace is present. In all the places where the Eucharist is celebrated, a great network of peace spreads through the world. The communities gathered around the Eucharist make up a kingdom of peace as wide as the world itself. When we celebrate the Eucharist we find ourselves in Bethlehem, in the "house of bread". Christ gives himself to us and, in doing so, gives us his peace. He gives it to us so that we can carry the light of peace within and give it to others. He gives it to us so that we can become peacemakers and builders of peace in the world. And so we pray: Lord, fulfil your promise! Where there is conflict, give birth to peace! Where there is hatred, make love spring up! Where darkness prevails, let light shine! Make us heralds of your peace! Amen.
 
 (Source: [vatican.va](https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html), Libreria Editrice Vaticana)
+
+## Bibliography: Benedict XVI as Pope
+
+Principal documents and addresses of his pontificate (2005 to 2013),
+listed by type and date. Texts are on [vatican.va](https://www.vatican.va/content/benedict-xvi/en.html).
+
+### Encyclicals
+
+- Benedict XVI. [*Deus caritas est*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html). 25 December 2005.
+- Benedict XVI. [*Spe salvi*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html). 30 November 2007.
+- Benedict XVI. [*Caritas in veritate*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). 29 June 2009.
+
+### Apostolic exhortations
+
+- Benedict XVI. [*Sacramentum caritatis*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html). 22 February 2007.
+- Benedict XVI. [*Verbum Domini*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html). 30 September 2010.
+- Benedict XVI. [*Africae munus*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20111119_africae-munus.html). 19 November 2011.
+- Benedict XVI. [*Ecclesia in Medio Oriente*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20120914_ecclesia-in-medio-oriente.html). 14 September 2012.
+
+### Other documents
+
+- Benedict XVI. [*Summorum Pontificum*](https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html) (motu proprio). 7 July 2007.
+- Benedict XVI. [*Anglicanorum coetibus*](https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html) (apostolic constitution). 4 November 2009.
+
+### Notable addresses
+
+- Benedict XVI. [Faith, Reason and the University: Memories and Reflections](https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html) (Regensburg address). 12 September 2006.
+
+### Books published during the pontificate
+
+- Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 1, *From the Baptism in the Jordan to the Transfiguration*. 2007.
+- Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 2, *Holy Week: From the Entrance into Jerusalem to the Resurrection*. 2011.
+- Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 3, *The Infancy Narratives*. 2012.
+- Benedict XVI and Peter Seewald. *Light of the World: The Pope, the Church, and the Signs of the Times*. 2010.
+
+END
