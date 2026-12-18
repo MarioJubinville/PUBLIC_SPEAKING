@@ -222,11 +222,6 @@ Full texts are published by the Vatican.
 
 ## To Find
 
-
-
-
-
-
 <!-- Placeholder: add items here. -->
 
 ## Original Sources
