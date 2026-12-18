@@ -257,4 +257,39 @@ The word "peace" brings us to a third key to the liturgy of this holy Night. The
 Among Christians, the word "peace" has taken on a very particular meaning: it has become a word to designate communion in the Eucharist. There Christ's peace is present. In all the places where the Eucharist is celebrated, a great network of peace spreads through the world. The communities gathered around the Eucharist make up a kingdom of peace as wide as the world itself. When we celebrate the Eucharist we find ourselves in Bethlehem, in the "house of bread". Christ gives himself to us and, in doing so, gives us his peace. He gives it to us so that we can carry the light of peace within and give it to others. He gives it to us so that we can become peacemakers and builders of peace in the world. And so we pray: Lord, fulfil your promise! Where there is conflict, give birth to peace! Where there is hatred, make love spring up! Where darkness prevails, let light shine! Make us heralds of your peace! Amen.
 
 (Source: [vatican.va](https://www.vatican.va/content/benedict-xvi/en/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html), Libreria Editrice Vaticana)
+
+## Bibliography: Benedict XVI as Pope
+
+Principal documents and addresses of his pontificate (2005 to 2013),
+listed by type and date. Texts are on [vatican.va](https://www.vatican.va/content/benedict-xvi/en.html).
+
+### Encyclicals
+
+- Benedict XVI. [*Deus caritas est*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html). 25 December 2005.
+- Benedict XVI. [*Spe salvi*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html). 30 November 2007.
+- Benedict XVI. [*Caritas in veritate*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html). 29 June 2009.
+
+### Apostolic exhortations
+
+- Benedict XVI. [*Sacramentum caritatis*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html). 22 February 2007.
+- Benedict XVI. [*Verbum Domini*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html). 30 September 2010.
+- Benedict XVI. [*Africae munus*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20111119_africae-munus.html). 19 November 2011.
+- Benedict XVI. [*Ecclesia in Medio Oriente*](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20120914_ecclesia-in-medio-oriente.html). 14 September 2012.
+
+### Other documents
+
+- Benedict XVI. [*Summorum Pontificum*](https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html) (motu proprio). 7 July 2007.
+- Benedict XVI. [*Anglicanorum coetibus*](https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html) (apostolic constitution). 4 November 2009.
+
+### Notable addresses
+
+- Benedict XVI. [Faith, Reason and the University: Memories and Reflections](https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html) (Regensburg address). 12 September 2006.
+
+### Books published during the pontificate
+
+- Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 1, *From the Baptism in the Jordan to the Transfiguration*. 2007.
+- Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 2, *Holy Week: From the Entrance into Jerusalem to the Resurrection*. 2011.
+- Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 3, *The Infancy Narratives*. 2012.
+- Benedict XVI and Peter Seewald. *Light of the World: The Pope, the Church, and the Signs of the Times*. 2010.
+
 END
