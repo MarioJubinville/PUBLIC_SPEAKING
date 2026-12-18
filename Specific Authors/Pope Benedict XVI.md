@@ -288,5 +288,3 @@ listed by type and date. Texts are on [vatican.va](https://www.vatican.va/conten
 - Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 2, *Holy Week: From the Entrance into Jerusalem to the Resurrection*. 2011.
 - Joseph Ratzinger / Benedict XVI. *Jesus of Nazareth*. Vol. 3, *The Infancy Narratives*. 2012.
 - Benedict XVI and Peter Seewald. *Light of the World: The Pope, the Church, and the Signs of the Times*. 2010.
-
-END
